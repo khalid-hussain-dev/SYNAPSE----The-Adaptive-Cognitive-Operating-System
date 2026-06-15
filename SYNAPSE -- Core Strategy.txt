@@ -1,0 +1,88 @@
+CORE STRATEGY
+
+We split development into 5 layers:
+
+1. UI Layer (React Frontend)
+SYNAPSE interface
+dashboards
+animations
+adaptive layouts
+2. Interaction Engine
+state management
+user behavior tracking
+UI re-render logic
+3. Cognitive Intelligence Layer (DeepSeek API)
+behavioral analysis
+recommendations
+workload evaluation
+4. Adaptation Engine
+decides UI changes
+triggers mode switching
+modifies layouts dynamically
+5. Data Layer
+local storage / lightweight DB
+session history
+user patterns
+
+6. UI/UX GUIDELINES
+6.1 Design Style
+glassmorphism
+soft gradients
+dark futuristic theme
+spatial UI layout
+smooth motion transitions
+6.2 Interaction Rules
+minimal clicks
+maximum contextual actions
+drag-and-drop support
+instant feedback on actions
+6.3 Animation Rules
+use Framer Motion
+avoid heavy animation delays
+transitions must feel “alive but not distracting”
+7. DEVELOPMENT PHASES
+Phase 1 — Core UI System
+layout system
+dashboard structure
+navigation system
+Phase 2 — Interaction Tracking Engine
+user activity logging
+session tracking
+Phase 3 — AI Integration
+DeepSeek API connection
+behavioral analysis engine
+Phase 4 — Adaptation Engine
+dynamic UI updates
+mode switching logic
+Phase 5 — Polish & HCI Evaluation
+usability testing setup
+refinement of UX flows
+performance optimization
+8. NON-NEGOTIABLE REQUIREMENTS
+system must remain responsive
+UI must always prioritize clarity
+no feature should increase cognitive load
+AI must enhance UX, not dominate it
+every feature must map to an HCI principle
+9. SUCCESS CRITERIA
+
+The system is successful if:
+
+UI adapts meaningfully to user behavior
+users experience reduced cognitive effort
+interface feels “alive” and intelligent
+usability tests show improved focus efficiency
+10. FINAL NOTE FOR CODEX
+
+This project is not a static application.
+
+It is an adaptive cognitive system.
+
+Every module must be designed with:
+
+modularity
+observability
+extensibility
+UI responsiveness
+
+Build with production-level structure even if this is a prototype.

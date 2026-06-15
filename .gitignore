@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+.tmp/
+.env
+.env.*
+DeepSeek API.txt
+npm-debug.log*
